@@ -1,0 +1,121 @@
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            background-color: black;
+        }
+		
+		.header {
+            color: white;
+            background-color: orange;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .wrapper {
+            display: flex; 
+            min-height: 100vh;
+        }
+		
+        nav {
+            color: white;
+            background-color: black; 
+            width: 25%; 
+            padding: 30px;
+            box-sizing: border-box;
+        }
+
+        nav h3 {
+            border-bottom: 2px solid white;
+            padding-bottom: 15px;
+            margin-top: 0;
+            font-size: 18px;
+        }
+
+        nav ul {
+            list-style: none; 
+            padding: 0;
+            margin: 0;
+        }
+
+        nav ul li {
+            margin-bottom: 12px;
+            font-size: 14px;
+            line-height: 1.4;
+        }
+
+        main {
+            width: 75%; 
+            background-color: white;
+            padding: 40px;
+            box-sizing: border-box;
+        }
+
+        main h1 {
+            margin-top: 0;
+            margin-bottom: 25px;
+            font-size: 28px;
+            color: black;
+        }
+		div img{
+				width: 50%;
+				height: 50%;
+		}
+
+        .banner-text h2 {
+            color: orange; 
+            margin-top: 0;
+            margin-bottom: 15px;
+            font-size: 22px;
+        }
+
+        .banner-text ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            font-size: 13px;
+            line-height: 1.6;
+        }
+
+      
+        .banner-text ul li::before {
+            content: "• "; 
+            color: black;
+            font-weight: bold;
+        }
+
+        .description-text p {
+            font-size: 14px;
+            line-height: 1.8;
+            color: black;
+            margin-bottom: 15px;
+        }
+
+        .accreditation-section h3 {
+            margin-top: 30px;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse; 
+            font-size: 14px;
+        }
+
+        table, th, td {
+            border: 1px solid black; 
+        }
+
+        th {
+            background-color: orange; 
+            color: white;
+            padding: 12px;
+            text-align: left;
+        }
+
+        td {
+            padding: 12px;
+            color: black;
+        }
+
